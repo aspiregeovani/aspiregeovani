@@ -1,6 +1,6 @@
 [![Geovane Martins de Moraes · Tech Lead de Desenvolvimento · Abrir portfólio](./portfolio.jpg)](https://aspiregeo.dev/)
 
-Sou **Geovane Martins de Moraes**, Tech Lead de Desenvolvimento na Domtec Sistemas. Lidero a equipe de sustentação e atendimento N3. Corrigimos bugs e ajudamos o suporte N2, que atende diretamente os clientes, a investigar os casos mais complexos.
+Sou **Geovane Martins de Moraes**, Tech Lead de Desenvolvimento na Domtec Sistemas. Lidero a equipe de Sustentação e atendimento N3. Investigamos falhas, desenvolvemos correções e apoiamos o Suporte e a Implantação durante o atendimento ao cliente.
 
 Comecei criando mods para Minecraft, sites e projetos próprios. Trabalho com TI desde 2017. Entrei na Domtec como estagiário em 2020 e assumi a liderança técnica em 2025. Sou **Técnico em Desenvolvimento de Sistemas** pela Etec Joaquim Ferreira do Amaral e formado em **Ciência da Computação** pela Universidade Paulista.
 
@@ -8,15 +8,15 @@ Gosto de descobrir por que uma tarefa dá tanto trabalho e o que o software pode
 
 ### [Atlas ↗](https://aspiregeo.dev/#atlas)
 
-Criei o Atlas para ajudar a equipe de sustentação a priorizar e analisar as ocorrências registradas pelo N1 e pelo N2 no sistema de tickets. O objetivo é dar ao cliente uma resposta ou uma solução o quanto antes. Na **Central de Licenças**, a equipe gerencia hotfixes e releases oficiais e confere qual versão cada cliente usa. Em uma fila separada, o Atlas reúne os atendimentos do **Atlas N3**, meu bot para o Microsoft Teams.
+Criei o Atlas para a Sustentação gerenciar demandas a partir das ocorrências que o Suporte e a Implantação registram no sistema corporativo. Quando há uma falha, a equipe acompanha a correção até a entrega da release ao cliente. Quando não cabe uma nova correção, quem abriu o ticket recebe uma explicação detalhada para repassar ao cliente.
 
-A **Atlas API** fornece dados de licenças e versões a outros sistemas autorizados. Com o **Atlas MCP**, a equipe pode executar pelo Claude quase todas as tarefas do dia a dia do Atlas e do Atlas N3, como consultar atendimentos, criar demandas e atualizar etapas.
+A **Central de Licenças** reúne as versões de cada cliente, os hotfixes e as releases oficiais. A **Atlas API** disponibiliza esses dados a outros sistemas autorizados. Com o **Atlas MCP**, a equipe pode realizar pelo Claude quase todas as tarefas do Atlas e do Atlas N3, incluindo consultar o histórico para identificar problemas já corrigidos.
 
 **Tecnologias** · React, Node.js, Express, Firebase, PostgreSQL e MCP
 
 ### [Atlas N3 ↗](https://aspiregeo.dev/#atlas-n3)
 
-O suporte N2 pede ajuda ao N3 na própria conversa do Microsoft Teams. O bot mantém o responsável e a prioridade em sincronia com a fila do Atlas. Se o problema persistir, a equipe abre uma ocorrência e encerra o atendimento sem solução.
+O Atlas N3 é um bot do Microsoft Teams integrado ao Atlas. Cada atendimento é um ticket prioritário porque o cliente está em linha com o Suporte (N1 ou N2) ou com a Implantação. O atendimento termina com o diagnóstico. Se houver uma falha, a correção pode seguir como hotfix ou entrar no fluxo normal de demandas.
 
 **Tecnologias** · TypeScript, Teams SDK, Node.js, Prisma e PostgreSQL
 
